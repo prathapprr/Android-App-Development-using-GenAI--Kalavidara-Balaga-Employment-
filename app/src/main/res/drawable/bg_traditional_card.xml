@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bottom Layer: Organic Hand-Drawn Stroke -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp" />
+            <stroke
+                android:width="2dp"
+                android:color="@color/primaryDarkColor"
+                android:dashWidth="30dp"
+                android:dashGap="4dp" />
+        </shape>
+    </item>
+
+    <!-- Middle Layer: Slight Offset for Depth -->
+    <item android:bottom="2dp" android:right="2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp" />
+            <stroke
+                android:width="1.5dp"
+                android:color="@color/primaryLightColor"
+                android:dashWidth="50dp"
+                android:dashGap="2dp" />
+        </shape>
+    </item>
+
+    <!-- Top Layer: Main Card Surface -->
+    <item android:bottom="3dp" android:left="3dp" android:right="3dp" android:top="3dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/md_theme_light_surface" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</layer-list>

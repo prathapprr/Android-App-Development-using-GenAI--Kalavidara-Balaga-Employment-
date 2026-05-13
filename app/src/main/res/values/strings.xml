@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Kalavidara Balaga</string>
+    <string name="search_hint">Search artist or art type</string>
+    <string name="filter_district">Select District</string>
+    <string name="filter_art_type">Select Art Type</string>
+    <string name="add_artist">Add Artist</string>
+    <string name="call_now">Call Now</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="share_profile">Share Profile</string>
+    <string name="equipment">Equipment</string>
+    <string name="gallery">Gallery</string>
+    <string name="save">Save Artist</string>
+    <string name="upload_image">Upload Image</string>
+    <string name="cultural_heritage">Cultural Heritage of Karnataka</string>
+    <string name="app_logo_desc">App Logo</string>
+    <string name="no_artists_found">No Artists Found</string>
+    <string name="empty_state_desc">Try adjusting your filters or search query to find more artists.</string>
+    <string name="share_text">Check out this amazing %1$s troupe (%2$s) from %3$s! Contact: %4$s</string>
+    <string name="discover_artists">Discover Folk Artists</string>
+    <string name="discover_artists_greeting">%1$s, Artist Seeker!</string>
+    <string name="all_art">All Art</string>
+    <string name="join_as_artist">Join as Artist</string>
+    <string name="artist_added_successfully">Artist Added Successfully!</string>
+    <string name="done">Done</string>
+
+    <string-array name="districts_array">
+        <item>All Districts</item>
+        <item>Bagalkot</item>
+        <item>Ballari</item>
+        <item>Belagavi</item>
+        <item>Bengaluru Rural</item>
+        <item>Bengaluru Urban</item>
+        <item>Bidar</item>
+        <item>Chamarajanagar</item>
+        <item>Chikkaballapur</item>
+        <item>Chikkamagaluru</item>
+        <item>Chitradurga</item>
+        <item>Dakshina Kannada</item>
+        <item>Davanagere</item>
+        <item>Dharwad</item>
+        <item>Gadag</item>
+        <item>Hassan</item>
+        <item>Haveri</item>
+        <item>Kalaburagi</item>
+        <item>Kodagu</item>
+        <item>Kolar</item>
+        <item>Koppal</item>
+        <item>Mandya</item>
+        <item>Mysuru</item>
+        <item>Raichur</item>
+        <item>Ramanagara</item>
+        <item>Shivamogga</item>
+        <item>Tumakuru</item>
+        <item>Udupi</item>
+        <item>Uttara Kannada</item>
+        <item>Vijayapura</item>
+        <item>Yadgir</item>
+        <item>Vijayanagara</item>
+    </string-array>
+    
+    <string-array name="art_types_array">
+        <item>All Art Types</item>
+        <item>Dollu Kunitha</item>
+        <item>Yakshagana</item>
+        <item>Kamsale</item>
+        <item>Veeragase</item>
+        <item>Goravara Kunitha</item>
+        <item>Bhootha Kola</item>
+        <item>Pooja Kunitha</item>
+        <item>Somana Kunitha</item>
+        <item>Jaggalige Mela</item>
+        <item>Suggi Kunitha</item>
+        <item>Karadi Majalu</item>
+        <item>Krishna Parijatha</item>
+        <item>Togalu Gombeyaata</item>
+        <item>Lambani Dance</item>
+    </string-array>
+</resources>

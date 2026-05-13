@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ಕಲಾವಿದರ ಬಳಗ</string>
+    <string name="search_hint">ಕಲಾವಿದ ಅಥವಾ ಕಲೆಯ ಹೆಸರನ್ನು ಹುಡುಕಿ</string>
+    <string name="filter_district">ಜಿಲ್ಲೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="filter_art_type">ಕಲೆಯ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="add_artist">ಕಲಾವಿದರನ್ನು ಸೇರಿಸಿ</string>
+    <string name="call_now">ಕರೆ ಮಾಡಿ</string>
+    <string name="whatsapp">ವಾಟ್ಸಾಪ್</string>
+    <string name="share_profile">ಪ್ರೊಫೈಲ್ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="equipment">ಪರಿಕರಗಳು</string>
+    <string name="gallery">ಗ್ಯಾಲರಿ</string>
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="upload_image">ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="cultural_heritage">ಕರ್ನಾಟಕದ ಸಾಂಸ್ಕೃತಿಕ ಪರಂಪರೆ</string>
+    <string name="no_artists_found">ಯಾವುದೇ ಕಲಾವಿದರು ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="empty_state_desc">ಹೆಚ್ಚಿನ ಕಲಾವಿದರನ್ನು ಹುಡುಕಲು ನಿಮ್ಮ ಫಿಲ್ಟರ್‌ಗಳನ್ನು ಬದಲಾಯಿಸಿ.</string>
+    <string name="discover_artists">ಜಾನಪದ ಕಲಾವಿದರನ್ನು ಅನ್ವೇಷಿಸಿ</string>
+    <string name="all_art">ಎಲ್ಲಾ ಕಲೆಗಳು</string>
+    <string name="join_as_artist">ಕಲಾವಿದರಾಗಿ ಸೇರಿ</string>
+    <string name="artist_added_successfully">ಕಲಾವಿದರನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸೇರಿಸಲಾಗಿದೆ!</string>
+    <string name="done">ಮುಗಿದಿದೆ</string>
+</resources>

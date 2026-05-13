@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Colors: Traditional Indian Palette -->
+    <color name="primaryColor">#FF9933</color> <!-- Deep Saffron -->
+    <color name="primaryLightColor">#FFB870</color>
+    <color name="primaryDarkColor">#C2661A</color>
+    
+    <color name="secondaryColor">#B22222</color> <!-- Terracotta Red -->
+    <color name="secondaryLightColor">#D65C5C</color>
+    <color name="secondaryDarkColor">#800000</color>
+
+    <!-- Material 3 mappings (Light Theme) -->
+    <color name="md_theme_light_primary">#FF9933</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#FFE4C4</color>
+    <color name="md_theme_light_onPrimaryContainer">#803300</color>
+    
+    <color name="md_theme_light_secondary">#B22222</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#FFD6D6</color>
+    <color name="md_theme_light_onSecondaryContainer">#4D0000</color>
+    
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    
+    <color name="md_theme_light_background">#FFF5E1</color> <!-- Earthy Cream -->
+    <color name="md_theme_light_onBackground">#3E2723</color> <!-- Dark Brown -->
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#3E2723</color>
+    <color name="md_theme_light_surfaceVariant">#F5DEB3</color>
+    <color name="md_theme_light_onSurfaceVariant">#5D4037</color>
+    
+    <!-- General UI Colors -->
+    <color name="primaryTextColor">#3E2723</color>
+    <color name="secondaryTextColor">#5D4037</color>
+    <color name="softGrayBorder">#D7CCC8</color>
+    
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background">#FFF5E1</color>
+    <color name="card_background">#FFFFFF</color>
+</resources>

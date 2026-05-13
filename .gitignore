@@ -1,0 +1,41 @@
+# Built artifacts
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# Local configuration files
+local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+.project
+.classpath
+.settings/
+
+# External native build folder
+.externalNativeBuild/
+.cxx/
+
+# Captured Screenshots
+captures/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services
+google-services.json
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Gradle generated files
+.gradletasknamecache
+
+# Log files
+*.log
